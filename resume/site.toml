@@ -67,7 +67,8 @@ url = "https://www.sogang.ac.kr/en/home"
 order = ["rapid", "quartermaster", "draftsmith"]
 
 [entries.rapid]
-thumb = "images/rapid.png"
+thumb = "images/rapid.jpg"
+thumb_dark = "images/rapid-dark.jpg"
 title = "RAPID"
 blurb = "Laser-lithography system that writes photonic patterns onto a spinning disc. Built with VHDL on a Zynq FPGA, a custom UART pipeline in C, and a real-time Python GUI."
 tags = ["VHDL", "C", "Python", "FPGA", "UART"]
@@ -77,6 +78,7 @@ site_only = true
 title = "Quartermaster"
 url = "https://github.com/Rojoloco04/Quartermaster"
 thumb = "images/quartermaster.png"
+thumb_dark = "images/quartermaster-dark.png"
 tagline = "Personal agent"
 blurb = "A personal agent I reach from Discord or Claude Code. It mirrors my Notion into a markdown vault, builds a digest from Google, Microsoft To Do and Spotify, and gives each Discord user a profile whose tools and file access are enforced in code, not by the prompt."
 tags = ["Python", "Claude Agent SDK", "MCP", "Discord", "Notion"]
@@ -85,7 +87,8 @@ tags = ["Python", "Claude Agent SDK", "MCP", "Discord", "Notion"]
 site_only = true
 title = "Draftsmith"
 url = "https://github.com/Rojoloco04/draftsmith"
-thumb = "images/draftsmith.png"
+thumb = "images/draftsmith.jpg"
+thumb_dark = "images/draftsmith-dark.jpg"
 tagline = "League of Legends stats app"
 blurb = "A Windows desktop app that archives my ranked League matches from the Riot API and builds a local dashboard on my champion pool, laning and lead conversion, with a live champ-select overlay beside the game client."
 tags = ["Go", "SQLite", "WebView2", "Riot API"]
