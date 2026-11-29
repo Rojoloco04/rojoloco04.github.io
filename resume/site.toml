@@ -38,7 +38,7 @@ logo = "images/gatech.png"
 logo_alt = "Georgia Tech"
 url = "https://www.gatech.edu"
 heading = "M.S. Computer Science"
-dates = "Aug. 2026 – May 2029"
+dates = "Aug. 2026 – Aug. 2029"
 meta = "Computing Systems · {location} · {dates}"
 
 [entries.slu]
