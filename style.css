@@ -358,7 +358,7 @@ html.dark .logo img.lift {
 /* Screenshots are shown in greyscale so the mixed captures sit quietly together;
    colour returns on hover (and is always on where there is no hover). */
 .thumb {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
   border: 1px solid rgb(var(--c-line));
   background: rgb(var(--c-surface));
@@ -370,8 +370,17 @@ html.dark .logo img.lift {
   object-fit: cover;
   object-position: top;
   filter: grayscale(1);
-  opacity: 0.85;
   transition: filter 0.4s ease, opacity 0.4s ease;
+}
+
+/* A project with a dark capture shows it in dark mode instead. */
+.thumb .thumb-dark,
+html.dark .thumb .thumb-light {
+  display: none;
+}
+
+html.dark .thumb .thumb-dark {
+  display: block;
 }
 
 .project-title {
